@@ -3,8 +3,9 @@
 (function() {
   "use strict";
 
+  
   /**
-   * Apply .scrolled class to the body as the page is scrolled down
+   * Apply .scrolled class to the body as the page is sd
    */
   function toggleScrolled() {
     const selectBody = document.querySelector('body');
@@ -17,7 +18,7 @@
   window.addEventListener('load', toggleScrolled);
 
   /**
-   * Mobile nav toggle
+   * Mobile nav tg
    */
   const mobileNavToggleBtn = document.querySelector('.mobile-nav-toggle');
 
